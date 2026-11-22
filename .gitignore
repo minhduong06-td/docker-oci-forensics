@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Dữ liệu thực nghiệm (tải riêng theo dataset/real/evidence.txt và dataset/real/samples.txt)
+dataset/real/evidence/
+dataset/real/samples/
+
+# Kết quả tạm
+output/
+.pytest_cache/
